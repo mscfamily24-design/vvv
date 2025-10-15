@@ -1,29 +1,15 @@
-<!DOCTYPE html>
-<html>
-<head>
-<style>
-body {background-color: powderblue;}
-h1   {color: blue;}
-p    {color: red;}
-</style>
-</head>
-<body>
-
-<h1>This is a heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>
-
-<!DOCTYPE html>
-<html>
-<head>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-<h1>This is a heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>
+<form>
+    <label for="firstname">First name: </label>
+    <input type="text" name="firstname"  required>
+    <br>
+    <label for="lastname">Last name: </label>
+    <input type="text" name="lastname"  required>
+    <br>
+    <label for="email">email: </label>
+    <input type="email" name="email"  required>
+    <br>
+    <label for="password">password: </label>
+    <input type="password" name="password"  required>
+    <br>
+    <input type="submit" value="Login!">
+</form>
